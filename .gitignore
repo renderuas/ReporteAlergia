@@ -1,0 +1,38 @@
+# Entorno Virtual de Python
+.venv/
+venv/
+ENV/
+env/
+
+# Variables de entorno y credenciales (¡Muy importante no subir!)
+.env
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caché de Datos de Polen (Comunidad de Madrid)
+data_cache/
+
+# Informes Generados Localmente
+reports/last_report.html
+reports/
+
+# Archivos de Logs
+logs/
+
+# IDEs y Editores de código
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Archivos del Sistema Operativo
+Thumbs.db
+db.properties
+Desktop.ini
+.DS_Store

@@ -1,0 +1,86 @@
+{
+  "locality_mappings": {
+    "rivas vaciamadrid": "COSL",
+    "rivas-vaciamadrid": "COSL",
+    "rivas": "COSL",
+    "coslada": "COSL",
+    "alcalá de henares": "ALCA",
+    "alcala de henares": "ALCA",
+    "alcalá": "ALCA",
+    "alcobendas": "ALCO",
+    "san sebastián de los reyes": "ALCO",
+    "san sebastian de los reyes": "ALCO",
+    "aranjuez": "ARAN",
+    "collado villalba": "VILL",
+    "villalba": "VILL",
+    "getafe": "GETA",
+    "las rozas": "ROZA",
+    "las rozas de madrid": "ROZA",
+    "leganés": "GETA",
+    "leganes": "GETA",
+    "madrid arganzuela": "AYTM",
+    "madrid-arganzuela": "AYTM",
+    "arganzuela": "AYTM",
+    "madrid salamanca": "ALER",
+    "madrid-salamanca": "ALER",
+    "salamanca": "ALER",
+    "madrid ciudad universitaria": "FACF",
+    "madrid-ciudad universitaria": "FACF",
+    "ciudad universitaria": "FACF",
+    "madrid": "AYTM"
+  },
+  "station_names": {
+    "ALCA": "Alcalá de Henares",
+    "ALCO": "Alcobendas",
+    "ALER": "Madrid - Barrio de Salamanca",
+    "ARAN": "Aranjuez",
+    "AYTM": "Madrid - Arganzuela",
+    "COSL": "Coslada",
+    "FACF": "Madrid - Ciudad Universitaria",
+    "GETA": "Getafe",
+    "ROZA": "Las Rozas",
+    "VILL": "Collado Villalba"
+  },
+  "thresholds": {
+    "Gramíneas": {
+      "medium": 30,
+      "high": 50
+    },
+    "Olivo": {
+      "medium": 50,
+      "high": 200
+    },
+    "Cupresáceas/Taxáceas": {
+      "medium": 50,
+      "high": 135
+    },
+    "Plátano de paseo": {
+      "medium": 50,
+      "high": 135
+    },
+    "Quercus": {
+      "medium": 50,
+      "high": 150
+    },
+    "Plantago": {
+      "medium": 25,
+      "high": 50
+    },
+    "Urticaceae (Ortigas)": {
+      "medium": 30,
+      "high": 100
+    },
+    "Abedul": {
+      "medium": 30,
+      "high": 80
+    },
+    "Artemisia": {
+      "medium": 25,
+      "high": 50
+    }
+  },
+  "default_thresholds": {
+    "medium": 30,
+    "high": 100
+  }
+}
